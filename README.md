@@ -2,7 +2,7 @@
 
 Thresholds a photo, finds the contours and draws a green box around each one.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ![Saved output of the notebook](output.png)
 
